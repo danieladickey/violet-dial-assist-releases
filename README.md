@@ -13,7 +13,7 @@ This repo holds release files only (zip and latest.json). The source is private.
 5. Your settings file is created on first start: %USERPROFILE%\.call-script\config.json
    Example: {"name": "Sam Lee", "callbacks": [{"label": "Direct callback", "number": "555-987-6543 x100"}]}
    Refresh the page after editing.
-6. Company settings (company name, shared callback numbers, links, support contact) go in org.json next to server.py. Copy org.example.json to org.json and fill it in, or use the one your company gives you.
+6. Company settings (company name, shared callback numbers, links, support contact) go in org.json next to server.py. Your company's IT department should set this file up for you. org.example.json shows the format.
 
 ## Updates
 
