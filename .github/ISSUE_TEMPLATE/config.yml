@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Email instead
-    url: mailto:danieladickey@gmail.com
-    about: No GitHub account? Email the bug or idea.
+    url: https://github.com/danieladickey/violet-dial-assist-releases#report-a-bug-or-idea
+    about: No GitHub account? Email danieladickey@gmail.com
