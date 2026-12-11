@@ -23,6 +23,9 @@ The server checks latest.json here when it starts, downloads a newer zip in the 
 
 Notes stay on your PC in %USERPROFILE%\.call-script. Cleared calls are kept 48 hours. Nothing is sent anywhere except the update check.
 
+## Report a bug or idea
+Open an issue: https://github.com/danieladickey/violet-dial-assist-releases/issues/new/choose (needs a free GitHub account), or email danieladickey@gmail.com.
+
 ## AI agents
 
 AGENTS.md (in the zip) tells AI agents how to read and fill the page.
