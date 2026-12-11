@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in Violet Dial Assist is not working.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Violet Dial Assist version
+      description: Find it under the gear on the page.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows or Linux
+      options:
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or log
+      description: Remove caller names and numbers first.
