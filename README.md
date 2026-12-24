@@ -9,7 +9,7 @@ This repo holds release files only (zip and latest.json). The source is private.
 1. Install Python 3 (https://www.python.org/downloads/). Tick "Add python.exe to PATH".
 2. Download violet-dial-assist.zip from the newest release: https://github.com/danieladickey/violet-dial-assist-releases/releases/latest
 3. Unzip it to a folder of your own, for example %USERPROFILE%\Scripts\VioletDialAssist
-4. Double-click start.bat. The page opens at http://localhost:8766/. Only your own PC can reach it. The page asks for your first name and phone extension until you save them.
+4. Double-click start.bat. The page opens at http://localhost:8766/, and on Windows the server installs the Violet Dial Assist app within a few minutes (about 55 MB) and opens it. Use the app from then on (Start menu > Violet Dial Assist): the call bar (Live call and Recent) is only in the app. Running start.bat again opens the app. Only your own PC can reach it. The page asks for your first name and phone extension until you save them.
 5. Your settings file is created on first start: %LOCALAPPDATA%\VioletDialAssist\settings.json
    Example: {"name": "Sam Lee", "callbacks": [{"label": "Direct callback", "number": "555-987-6543 x100"}]}
    Refresh the page after editing.
