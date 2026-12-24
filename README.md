@@ -13,7 +13,7 @@ This repo holds release files only (zip and latest.json). The source is private.
 5. Your settings file is created on first start: %LOCALAPPDATA%\VioletDialAssist\settings.json
    Example: {"name": "Sam Lee", "callbacks": [{"label": "Direct callback", "number": "555-987-6543 x100"}]}
    Refresh the page after editing.
-6. Company settings (company name, shared callback numbers, links, support contact) go in %LOCALAPPDATA%\VioletDial\org.json. Your company's IT department should set this file up for you. org.example.json (in the zip) shows the format. "transcribe_numbers" (for example ["555-987-6543"]) and "transcribe_extensions" (true) list your company's own numbers and extensions that may be transcribed without asking for an OK; check the recording laws that apply before you add anything.
+6. Company settings (company name, shared callback numbers, links, support contact) go in %LOCALAPPDATA%\VioletDial\org.json. Your company's IT department should set this file up for you. org.example.json (in the zip) shows the format.
 
 ## Updates
 
