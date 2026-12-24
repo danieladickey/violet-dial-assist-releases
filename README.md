@@ -8,20 +8,20 @@ This repo holds release files only (zip and latest.json). The source is private.
 
 1. Install Python 3 (https://www.python.org/downloads/). Tick "Add python.exe to PATH".
 2. Download violet-dial-assist.zip from the newest release: https://github.com/danieladickey/violet-dial-assist-releases/releases/latest
-3. Unzip it to a folder of your own, for example %USERPROFILE%\Scripts\call-script
+3. Unzip it to a folder of your own, for example %USERPROFILE%\Scripts\VioletDialAssist
 4. Double-click start.bat. The page opens at http://localhost:8766/. Only your own PC can reach it.
-5. Your settings file is created on first start: %USERPROFILE%\.call-script\config.json
+5. Your settings file is created on first start: %LOCALAPPDATA%\VioletDialAssist\settings.json
    Example: {"name": "Sam Lee", "callbacks": [{"label": "Direct callback", "number": "555-987-6543 x100"}]}
    Refresh the page after editing.
-6. Company settings (company name, shared callback numbers, links, support contact) go in org.json next to server.py. Your company's IT department should set this file up for you. org.example.json shows the format.
+6. Company settings (company name, shared callback numbers, links, support contact) go in %LOCALAPPDATA%\VioletDial\org.json. Your company's IT department should set this file up for you. org.example.json (in the zip) shows the format.
 
 ## Updates
 
-The server checks latest.json here when it starts, downloads a newer zip in the background (checked against its SHA-256), and installs it on the next start. You can also press "Install and restart" under the gear on the page. Updates never touch your config.json or org.json. To turn updates off, add "update_url": "off" to config.json.
+The server checks latest.json here when it starts, downloads a newer zip in the background (checked against its SHA-256), and installs it on the next start. You can also press "Install and restart" under the gear on the page. Updates never touch your settings.json or org.json. To turn updates off, add "update_url": "off" to settings.json.
 
 ## Your data
 
-Notes stay on your PC in %USERPROFILE%\.call-script. Cleared calls are kept 48 hours. Nothing is sent anywhere except the update check.
+Notes stay on your PC in %LOCALAPPDATA%\VioletDialAssist\data. Cleared calls are kept 48 hours. Nothing is sent anywhere except the update check.
 
 ## Report a bug or idea
 Open an issue: https://github.com/danieladickey/violet-dial-assist-releases/issues/new/choose (needs a free GitHub account), or email danieladickey@gmail.com.
