@@ -17,7 +17,7 @@ This repo holds release files only (zip and latest.json). The source is private.
 
 ## Updates
 
-The server checks latest.json here when it starts, downloads a newer zip in the background (checked against its SHA-256), and installs it on the next start. You can also press "Install and restart" under the gear on the page. Updates never touch your settings.json or org.json. To turn updates off, add "update_url": "off" to settings.json.
+The server checks latest.json here when it starts, downloads a newer version in the background (checked against its SHA-256), and on Windows installs it by itself while the PC is idle (no call, no keyboard or mouse for 10 minutes, outside your work hours; after 3 days, at any idle moment) or at the next start. A version that doesn't start is rolled back. You can also press "Install and restart" under the gear on the page. Updates never touch your settings.json or org.json. To turn updates off, add "update_url": "off" to settings.json.
 
 ## Your data
 
